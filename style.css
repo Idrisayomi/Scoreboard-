@@ -1,0 +1,65 @@
+body {
+    background: #1B244A;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0px;
+}
+
+.scoreboard {
+    display: flex;
+    gap: 50px;
+}
+
+.team {
+    background: #0A0A23;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    width: 180px;
+  
+}
+
+.score {
+    background: black;
+    color: #F94F6D;
+    font-size: 60px;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 10px;
+    font-family: "Cursed timer ulil";
+}
+
+.buttons button  {
+    margin: 5px;
+    padding: 10px 15px;
+    font-size: 16px;
+    border: none;
+    background: #1B244A;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.reset-container {
+    text-align: center;
+    margin-top: 30px;
+}
+
+#reset-btn {
+    background: #F94F6D;
+    color: white;
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#reset-btn:hover {
+    opacity: 0.9;
+}
